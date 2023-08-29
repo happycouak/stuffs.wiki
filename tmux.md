@@ -1,3 +1,4 @@
+```
 #set-option -g status-style "bg=black,fg=gold"
 # Set status bar background and foreground color.
 set -g status-style fg=colour136,bg="#002b36"
@@ -27,3 +28,4 @@ set -g window-status-current-format ' #I #W '
 
 # split screen
 bind C-l send-keys 'C-l'
+```
